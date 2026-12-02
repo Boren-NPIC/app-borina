@@ -1,0 +1,8 @@
+{
+  "name": "appជួយធ្វើអោយចាយលុយចេះគិត",
+  "description": "Private personal finance ledger with cloud sync, installable mobile PWA, and multi-device access.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
